@@ -1,0 +1,27 @@
+<nav-bar nav-bar-style="nav-bar" showBackButton="{{ false }}">
+    <view class="add-new-data" bind:tap="openDetailPage">
+        <text>新增</text>
+        <image src="/resource/add.svg"></image>
+    </view>
+    <view class="tab" bind:tap="onViewSelect">
+        <view mark:id="day" class="tab-item day {{ currentTab === 'day' ? 'selected': '' }}">
+            <text>日</text>
+        </view>
+        <view mark:id="week" class="tab-item week {{ currentTab === 'week' ? 'selected': '' }}">
+            <text>周</text>
+        </view>
+        <view mark:id="month" class="tab-item month {{ currentTab === 'month' ? 'selected': '' }}">
+            <text>月</text>
+        </view>
+    </view>
+</nav-bar>
+<view class="view-container" style="margin-top: {{ topBarHeight }}px; height: {{ windowHeight }}px">
+    <day-view wx:if="{{ currentTab === 'day'}}" data="{{ viewData }}"
+        _time="{{ pickerDate }}" bind:onTapCard="onTapCard" 
+        bind:openDetailPage="openDetailPage" bind:setNewDay="setNewDay"></day-view>
+    <week-view wx:elif="{{ currentTab === 'week'}}" data="{{ viewData }}"
+        _time="{{ pickerDate }}" bind:setNewDay="setNewDay" bind:toNewDay="toNewDay">
+    </week-view>
+    <block wx:elif="{{ currentTab === 'month'}}">
+    </block>
+</view>

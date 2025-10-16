@@ -1,0 +1,8 @@
+<view class="date-picker-container" bind:tap="onSelectMonthView">
+    <image src="/resource/left.svg" id="date-reduce"></image>
+    <picker class="date-picker" mode="selector" range="{{ pickerTimeView.monthRange }}"
+        value="{{ pickerTimeView.month - 1 }}" bind:change="onSelectMonthChange">
+        <text>{{ pickerTimeView.monthRange[pickerTimeView.month - 1] }}</text>
+    </picker>
+    <image src="/resource/right.svg" id="date-add"></image>
+</view>

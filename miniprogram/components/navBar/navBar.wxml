@@ -1,0 +1,8 @@
+<view class="nav-container">
+	<view class="status-bar" style="height: {{ statusBarHeight }}px"></view>
+	<view class="nav-bar-style" style="height: {{ navBarHeight }}px">
+        <image wx:if="{{ showBackButton }}" bind:tap="onBack" class="img" src="/resource/back.svg"></image>
+        <text wx:if="{{ haveTitle }}" class="title" style="font-size: {{ titleSize }}rpx">{{ title }}</text>
+		<slot></slot>
+	</view>
+</view>

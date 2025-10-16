@@ -1,0 +1,22 @@
+.nav-container {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	z-index: 999;
+	background-color: white;
+    font-size: 20px;
+}
+
+.img {
+    position: absolute;
+    left: 4%;
+    height: 55rpx;
+    width: 55rpx;
+}
+
+.title {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}

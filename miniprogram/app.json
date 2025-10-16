@@ -1,0 +1,49 @@
+{
+    "pages": [
+        "pages/index/index",
+        "pages/history/history",
+        "pages/me/me",
+        "pages/detail/detail"
+    ],
+    "window": {
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+    },
+    "tabBar": {
+        "color": "grey",
+        "selectedColor": "rgb(26, 173, 25)",
+        "list": [{
+            "pagePath": "pages/index/index",
+            "text": "清单",
+            "iconPath": "resource/list.png",
+            "selectedIconPath": "resource/list_selected.png"
+        }, {
+            "pagePath": "pages/history/history",
+            "text": "历史",
+            "iconPath": "resource/history.png",
+            "selectedIconPath": "resource/history_selected.png"
+        }, {
+            "pagePath": "pages/me/me",
+            "text": "个人",
+            "iconPath": "resource/me.png",
+            "selectedIconPath": "resource/me_selected.png"
+        }]
+    },
+    "style": "v2",
+    "renderer": "skyline",
+    "resolveAlias": {
+        "@/*": "/*"
+    },
+    "rendererOptions": {
+        "skyline": {
+            "defaultDisplayBlock": true,
+            "defaultContentBox": false,
+            "disableABTest": true,
+            "sdkVersionBegin": "3.0.0",
+            "sdkVersionEnd": "15.255.255"
+        }
+    },
+    "componentFramework": "glass-easel",
+    "sitemapLocation": "sitemap.json",
+    "lazyCodeLoading": "requiredComponents"
+}

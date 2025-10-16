@@ -1,0 +1,20 @@
+<view class="date-picker-container" bind:tap="arrowChange">
+    <button class="back-to-today" bind:tap="backToday">回到今天</button>
+    <image src="/resource/left.svg" mark:id="date-reduce"></image>
+    <picker class="date-picker" mode="date" value="{{ dateStr }}" bind:change="pickerChange">
+        <text> {{ dateStr }} </text>
+    </picker>
+    <image src="/resource/right.svg" mark:id="date-add"></image>
+</view>
+<scroll-view class="item-container" scroll-y bind:tap="onTapCard">
+    <view class="card" wx:for="{{ data }}" wx:key="id" mark:index="{{ index }}">
+        <view class="content {{ item.ui.clicked ? 'clicked': '' }} {{ item.status }}">
+            <view class="time"><text>{{ item.deadlineString }}</text></view>
+            <text>{{ item.content }}</text>
+        </view>
+        <view class="img-container" mark:detail="{{ true }}">
+            <image class="img" src="../../resource/editor.svg"></image>
+        </view>
+    </view>
+    <view class="empty"></view>
+</scroll-view>

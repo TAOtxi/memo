@@ -1,0 +1,74 @@
+.page {
+    background-color: rgb(243, 243, 243);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: flex-start;
+    padding: 30rpx 40rpx;
+    flex-direction: column;
+
+    .input {
+        height: 60rpx;
+        width: 100%;
+        background-color: white;
+    }
+
+    .time {
+        width: 80%;
+    }
+}
+
+.row-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 45rpx;
+    height: 60rpx;
+    width: 100%;
+
+    .priority-slider {
+        width: 60%;
+    }
+
+    .time-picker {
+        display: flex;
+        align-items: center;
+    }
+}
+
+
+.status {
+    width: 65%;
+
+    &>view {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .switch {
+        transform: scale(0.85);
+        margin-right: 10rpx;
+    }
+}
+
+.btn {
+    margin-top: 145rpx;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+
+    &>button {
+        transform: scale(0.9);
+    }
+
+    .save-button {
+        margin-right: 30rpx;
+    }
+
+    .delete-button {
+        border: 1px solid rgb(250, 84, 84);
+    }
+}

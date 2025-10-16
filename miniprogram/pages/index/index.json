@@ -1,0 +1,8 @@
+{
+    "usingComponents": {
+        "nav-bar": "/components/navBar/navBar",
+        "day-view": "/components/dayView/dayView",
+        "week-view": "/components/weekView/weekView",
+        "month-view": "/components/monthView/monthView"
+    }
+}

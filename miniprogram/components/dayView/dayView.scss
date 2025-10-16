@@ -1,0 +1,127 @@
+.date-picker-container {
+    display: flex;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    height: 90rpx;
+
+    &>image {
+        height: 50rpx;
+        width: 50rpx;
+    }
+
+    .date-picker {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 25rpx;
+        font-size: 36rpx;
+        width: 200rpx;
+    }
+
+    .back-to-today {
+        position: absolute;
+        background-color: white;
+        text-align: center;
+        color: black;
+        border-radius: 30rpx;
+        padding: 10rpx;
+        left: 20rpx;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 140rpx;
+        height: 60rpx;
+        font-size: 27rpx;
+        border: 1px solid gray;
+    }
+}
+
+.item-container {
+    background-color: rgb(243, 243, 243);
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 20rpx;
+    font-weight: normal;
+    height: calc(100% - 90rpx);
+
+    .card {
+        margin: 45rpx 20rpx 0 20rpx;
+        height: 150rpx;
+    }
+
+    .content {
+        height: 100%;
+        padding: 20rpx;
+        background-color: white;
+        border: 2rpx solid rgba(0, 0, 0, 0.1);
+        border-radius: 20rpx;
+        width: 100%;
+        transition: all 0.5s;
+        display: flex;
+        align-items: center;
+        z-index: 2;
+    }
+
+    .content>text {
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+    }
+
+    .content>.time {
+        position: absolute;
+        left: -2rpx;
+        top: -15rpx;
+        z-index: 3;
+        height: 25px;
+        font-size: 14px;
+        color: gray;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10rpx;
+        border-bottom-width: 0;
+        border-right-width: 0;
+        border-top-width: 2rpx;
+        border-left-width: 2rpx;
+        border-color: rgba(0, 0, 0, 0.1);
+        border-style: solid;
+        border-top-left-radius: 20rpx;
+        border-top-right-radius: 20rpx;
+        background-color: inherit;
+    }
+
+    .content.clicked {
+        width: 83%;
+    }
+
+    .content.finished {
+        background-color: rgb(243, 243, 243);
+    }
+
+    .empty {
+        height: 30px;
+    }
+}
+
+.img-container {
+    position: absolute;
+    height: 80rpx;
+    width: 80rpx;
+    border-radius: 100%;
+    border: 2px solid rgba(0, 0, 0, 0.1);
+    top: 50%;
+    right: 27rpx;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-50%);
+
+    .img {
+        height: 80%;
+        width: 80%;
+    }
+}

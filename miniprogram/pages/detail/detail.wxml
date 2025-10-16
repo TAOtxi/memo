@@ -1,0 +1,36 @@
+<nav-bar title="详细信息"></nav-bar>
+<view class="page" style="margin-top: {{ topBarHeight }}px">
+    <input class="input" value="{{ item.content }}" placeholder="待做任务" type="text" confirm-type="done"
+        bind:change="onTextChange" />
+    <view class="row-container">
+        <label for="priority">任务优先级</label>
+        <slider class="priority-slider" id="priority" min="0" max="100" block-size="14" value="{{ item.priority }}"
+            show-value bind:change="onPriorityChange"></slider>
+    </view>
+    <view class="row-container time">
+        <label>开始时间: </label>
+        <picker class="time-picker" mode="date" value="{{ startTimeDateStr }}" start="1949-10-01" end="2099-06-01"
+            bind:change="onStartTimeDateChange"><text>{{ startTimeDateStr }}</text></picker>
+        <picker class="time-picker" mode="time" value="{{ startTimeStr }}" start="00:00" end="23:59"
+            bind:change="onStartTimeChange"><text>{{ startTimeStr }}</text></picker>
+    </view>
+    <view class="row-container time">
+        <label>截止日期: </label>
+        <picker class="time-picker" mode="date" value="{{ deadlineDateStr }}" start="1949-10-01" end="2099-06-01"
+            bind:change="onDeadlineDateChange"><text>{{ deadlineDateStr }}</text></picker>
+        <picker class="time-picker" mode="time" value="{{ deadlineTimeStr }}" start="00:00" end="23:59"
+            bind:change="onDeadlineTimeChange"><text>{{ deadlineTimeStr }}</text></picker>
+    </view>
+    <view class="row-container status">
+        <label>状态: </label>
+        <view>
+            <switch class="switch" type="switch" checked="{{ item.status === 'pending' ? false: true }}"
+                bind:change="onStatusChange"></switch>
+            <text>{{ item.status === 'pending' ? '未完成': '已完成' }}</text>
+        </view>
+    </view>
+    <view class="btn">
+        <button class="save-button" type="primary" bind:tap="onSave">保存</button>
+        <button class="delete-button" type="warn" bind:tap="onDelete">删除</button>
+    </view>
+</view>

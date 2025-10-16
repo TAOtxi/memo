@@ -1,0 +1,111 @@
+.date-picker-container {
+    display: flex;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    height: 90rpx;
+
+    &>image {
+        height: 50rpx;
+        width: 50rpx;
+    }
+
+    .date-picker {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 25rpx;
+        font-size: 36rpx;
+        width: 200rpx;
+    }
+
+    .back-to-today {
+        position: absolute;
+        background-color: white;
+        text-align: center;
+        color: black;
+        border-radius: 30rpx;
+        padding: 10rpx;
+        left: 20rpx;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 140rpx;
+        height: 60rpx;
+        font-size: 27rpx;
+        border: 1px solid gray;
+    }
+}
+
+.view {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: row;
+    margin: 0 20rpx;
+    height: calc(100% - 170rpx);
+    border-radius: 20rpx;
+    border: 1px solid gray;
+    background-color: rgb(246, 246, 246);
+    overflow: hidden;
+}
+
+.view>.day:not(:last-child) {
+    border-right: 1rpx solid gray;
+}
+
+.view>.day {
+    flex: 1;
+    height: 100%;
+    width: auto;
+
+    .head {
+        display: flex;
+        flex-shrink: 0;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 100rpx;
+        width: 100%;
+        border-bottom: 1px solid gray;
+    }
+
+    .head.light {
+        background-color: rgb(64, 158, 255);
+    }
+
+    .content {
+        display: flex;
+        flex-grow: 1;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .content>.item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        height: 160rpx;
+        overflow: hidden;
+        width: 100%;
+        border-radius: 8rpx;
+        border: 1px solid gray;
+        background-color: aquamarine;
+        margin-bottom: 15rpx;
+        padding: 5rpx;
+
+        .time {
+            font-size: 25rpx;
+        }
+
+        .text {
+            width: 100%;
+            font-size: 21rpx;
+            margin-top: 25rpx;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+    }
+}

@@ -1,0 +1,23 @@
+<view class="date-picker-container" bind:tap="arrowChange">
+    <button class="back-to-today" bind:tap="backToday">回到今天</button>
+    <image src="/resource/left.svg" mark:id="date-reduce"></image>
+    <picker class="date-picker" mode="selector" range="{{ weekSelectRange }}" value="{{ currentWeek - 1 }}"
+        bind:change="pickerChange">
+        <text>{{ weekSelectRange[currentWeek - 1] }}</text>
+    </picker>
+    <image src="/resource/right.svg" mark:id="date-add"></image>
+</view>
+<view class="view">
+    <view class="day" wx:for="{{ weekData }}" wx:key="name" mark:day="{{ index }}" bind:tap="onTapDay">
+        <view class="head {{ item.isCurrentDay? 'light': ''}}">
+            <view class="name"><text>{{ item.name }}</text></view>
+            <view class="date"><text>{{ item.date }}</text></view>
+        </view>
+        <view class="content">
+            <view class="item" wx:for="{{ item.data }}" wx:for-item="data">
+                <text class="time">{{ data.time }}</text>
+                <view class="text"><text>{{ data.content }}</text></view>
+            </view>
+        </view>
+    </view>
+</view>
